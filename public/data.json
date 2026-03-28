@@ -1,0 +1,154 @@
+[
+    {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 87,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm orthodox",
+    "price": 780,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFk-G57TkfCDMQTC0iXN4194Yn797W4egdxfW2KZHSMLAojCQ9ZiIcitpYAF1uf_-uaY_AMzOdIfLYJMd5pMF47eNYoc3IrzBSQhmEZzSj&s=10"
+  },
+  {
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playerType": "Bowler",
+    "rating": 89,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm leg spin",
+    "price": 900,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNPzYmvhzcRDgKDxpFVD8JML1RTwCRZmwczT22aALAgllkAo4R-nHPRHmM9hRh43lEr6-qKsyq0cIOQdaoYDPLeUXsDhiM6BJxA5CgQLne&s=10"
+  },
+  {
+    "playerName": "Steve Smith",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 91,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm leg break",
+    "price": 9500,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBLLV6pf4ADBLxnfMojU29vwfkUKJUe9DLtZd2EDux_jBctrHOrAqfzXiNpElXC8AkpFzE1kXR4_kECmBJ4NPJ5UjIAx6LmRgB9J5f2iZ2dA&s=10"
+  },
+  {
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 89,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm leg break",
+    "price": 920000,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQECryrWqBda7c5fVXWxj0hOYNRLC89groBBxmUn_ELly9LOxP90CmkGLuWhnCyhM03gWhmwVLWU1hA9HLV8lVUpp7pKQ4r1pKhrMSjXEad&s=10"
+  },
+  {
+    "playerName": "Pat Cummins",
+    "playerCountry": "Australia",
+    "playerType": "Bowler",
+    "rating": 90,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 940000,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSRdse3SPP3fT_xlSfcEW1fdE3nSlqP0xvAhzaY3yHLfhQA9pJyrFdV0GOAfktvaqZwIzvVmR-ep9807bIiXHUnx-7K0ZfgbLMGrNGgKUJrAwVaYBOg93k0gKSupLE7EyeeZw6-QnTdjvmj&s=19"
+  },
+  {
+    "playerName": "AB de Villiers",
+    "playerCountry": "South Africa",
+    "playerType": "Batsman",
+    "rating": 94,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 1000000,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8By0tkr4tp3DAyF0mzoqTy0W5bJ0sbUID1jobvRQMWFm1ZRzY9AIx-PhRcLHfB6lzHZGToXB3DD4-eZxOFD_WfVJSSjUiCTZVG8BLG-7m&s=10"
+  },
+  {
+    "playerName": "Quinton de Kock",
+    "playerCountry": "South Africa",
+    "playerType": "Batsman",
+    "rating": 88,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 880000,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTfzmXNSI2BJdsHd6Kq-edBMSI4evIstYjcx8rrXA2cnnjZLD4gMeCQiGk3y2p0E40hbUW91SqDshvf8zr4EO2TWxvBtH9wsFkanpA_m4B_assYhUOWQt9w_7R-3JxwrvUhoGQyP-rKL48&s=19"
+  },
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 95,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 1200000,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDN_x3qsMAqlbRhBpGwv44hqQphdGCvCQkGD4hTuAww4EhMOVJyT2l55-hj2WMNBfit5ExLhwCdozA9eD-Ae2yCsqtFAoTvzu23yt80uCWrQ&s=10"
+  },
+  {
+    "playerName": "Rohit Sharma",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 92,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1100000,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSaVObIP5xnOyfGPI5qk-kX5jtalKr1VpJsxuOB0jEfAkzsWDYYpqpE0Q1i0AIcCXU4W6hmH3a2RfM-MkCtnqPPxk1wDYb-4yTnRo1jpcY1P2ln49dGQhNehJ1ADaE6qY2kachWYqDQBFE&s=19"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 92,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 1100000,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRZyu1IHeq2NnZcpAndfsel06KbbBdFun-KA1MbXwDttY-GO6nDc33MW2dcEHK13FFieoxgn0Z17nlrLwXBnqaT2Yam484c3gI-c47r22lNdlZyPdDA39ZCubiGJkfjvxzGQsbz4LYlOBdO&s=19"
+  },
+  {
+    "playerName": "Hardik Pandya",
+    "playerCountry": "India",
+    "playerType": "All-rounder",
+    "rating": 88,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 950000,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQ0LIJOYIR8-C_bZkg-1H4Ipmwt3qOxuxUMkdlWsJQ5NdXB9f7fHQo-lx483Wp1wQcGPuecB_TaZpnaED3GuV0_md0XojJFQ2PqZ6-c6_Qo_yTQI-NR2UaNmfoSKuyZkbJj6BQtpzR2yb-7&s=19"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-rounder",
+    "rating": 90,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 950000,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcT00paVgX25gT0j0b5Gx717Rn22seSokrxgPl9_byF0ftJT09oXJxJ-YuBZ-LU2ZOBaRqRn6QNZFvgJp9c6BXBcB5eeu1WUn6dQuoyIMUrCciJKKYN8HONREIqVY6vgjzqv3Xc_lTPMtr2W&s=19"
+  },
+  {
+    "playerName": "Joe Root",
+    "playerCountry": "England",
+    "playerType": "Batsman",
+    "rating": 89,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 900000,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRTMBRuOPnY-jH-eznaS3Az8iV2OMDHAMhJ4mgftaZ8e0i0ptxH13BNUQtHlC5O0rv4UYdi7vt74Vtqx9u-sgkdRGjKpUrn1kQopq2MZ7FE-P60tRCYCPrObc2PXozJh38bzRigQrmgyLA&s=19"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 88,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 850000,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9eUHZH9LlSjqEb1mETE2d_bJxIZYvybEtRyNE085CoIcJO2s1sQs_nzVxh_LeB-od5I9xnww9zSlePxjdlrzOTqIlT86483elXZRMZSK_oQ&s=10"
+  },
+  {
+    "playerName": "Trent Boult",
+    "playerCountry": "New Zealand",
+    "playerType": "Bowler",
+    "rating": 86,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "price": 800000,
+    "playerImg": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTjxLWyRfcvnjGrdLI3VmazyThZvAf4tG_lDKpfSbSJQx-6Q-heFJgG0d80erX6SqAWluLkg7XxRw53L8TK2OcSjfoNQsEx0QtHUzNyq51SXZbfCol98fZ4ngYqrdLzyyOBpHnVn0YuiTk&s=19https://example.com/images/trent_boult.png"
+  }
+  
+  
+]
